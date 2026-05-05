@@ -1,0 +1,36 @@
+{
+  "name": "ai-website-chatbot-admin-panel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Client-ready AI website chatbot with an admin knowledge panel, lead capture, and MySQL persistence.",
+  "scripts": {
+    "setup": "node server/scripts/setupDatabase.js",
+    "server": "node server/src/index.js",
+    "client": "vite --host 0.0.0.0",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "start": "node server/src/index.js"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.1.1",
+    "bcrypt": "^6.0.0",
+    "concurrently": "^9.2.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.2.1",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "lucide-react": "^0.555.0",
+    "morgan": "^1.10.1",
+    "mysql2": "^3.15.3",
+    "openai": "^6.10.0",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1"
+  },
+  "devDependencies": {
+    "vite": "^7.2.7"
+  }
+}
